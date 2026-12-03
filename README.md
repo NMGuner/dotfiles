@@ -11,7 +11,9 @@ Firstly, clone the repository and review the contents and configuration in order
 ```
 ### Updating dotfiles
 
-After the initial installation, making changes in the files inside `dotfiles` directory and executing `dotfiles.sh` will update the files in home directory.
+`dotfiles.sh` symlinks each file in the `dotfiles` directory into the home directory, so edits on either side change the same file and show up in the repo right away. Files it would replace are moved to `~/.dotfiles-backup`.
+
+Run `dotfiles.sh` again after adding or removing a file in `dotfiles`, or after moving the repo, since the links point to the repo's location. It also restores a link that a program replaced with a regular file.
 
 ### Other scripts
 
@@ -19,7 +21,7 @@ There are certain shell scripts here that setup more than just dotfiles in home 
 
 ### Language runtimes
 
-[mise](https://mise.jdx.dev/) installs the tools listed in `dotfiles/.config/mise/config.toml`, including Rust through rustup. After changing that file, run `dotfiles.sh` and then `mise.sh`.
+[mise](https://mise.jdx.dev/) installs the tools listed in `dotfiles/.config/mise/config.toml`, including Rust through rustup. After changing that file, run `mise.sh`.
 
 ### Lint hooks
 

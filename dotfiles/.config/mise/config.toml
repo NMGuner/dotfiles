@@ -1,5 +1,5 @@
 # Global tools for mise (https://mise.jdx.dev/), installed by scripts/mise.sh.
-# dotfiles.sh overwrites ~/.config/mise/config.toml, so add tools here rather than with `mise use -g`.
+# dotfiles.sh symlinks ~/.config/mise/config.toml to this file, so `mise use -g` also updates it here.
 
 [tools]
 node = "24"
