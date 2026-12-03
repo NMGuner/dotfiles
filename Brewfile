@@ -9,8 +9,6 @@ brew "ansible"
 brew "ant"
 # Tool for reverse engineering 3rd party, closed, binary Android apps
 brew "apktool"
-# Extendable version manager with support for Ruby, Node.js, Erlang & more
-brew "asdf"
 # Command-line tool to manipulate Android App Bundles
 brew "bundletool"
 # GNU File, Shell, and Text utilities
@@ -43,6 +41,8 @@ brew "lsd"
 brew "mas"
 # Dependency manager that installs and runs Swift command-line tool packages
 brew "mint"
+# Polyglot runtime manager
+brew "mise"
 # Deep clean and optimize your Mac
 brew "mole"
 # Drop-in replacement for Terraform. Infrastructure as Code Tool

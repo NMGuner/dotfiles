@@ -23,8 +23,8 @@ if [[ $REPLY =~ ^[Yy]$ ]]; then
     # Load Homebrew into PATH for the remaining scripts (needed on a fresh install)
     eval "$(/opt/homebrew/bin/brew shellenv)"
 
-    # Run asdf.sh
-    ./scripts/asdf.sh
+    # Run mise.sh
+    ./scripts/mise.sh
 
     # Run rust.sh
     ./scripts/rust.sh

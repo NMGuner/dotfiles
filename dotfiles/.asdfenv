@@ -1,8 +1,0 @@
-# asdf: https://asdf-vm.com/
-export PATH="${ASDF_DATA_DIR:-$HOME/.asdf}/shims:$PATH"
-
-# asdf-golang
-. ~/.asdf/plugins/golang/set-env.zsh
-
-# asdf-java
-. ~/.asdf/plugins/java/set-java-home.zsh

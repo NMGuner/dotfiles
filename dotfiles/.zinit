@@ -7,7 +7,7 @@ zinit light romkatv/powerlevel10k
 
 zinit snippet OMZL::git.zsh
 
-zinit snippet OMZP::asdf
+zinit snippet OMZP::mise
 zinit snippet OMZP::colored-man-pages
 zinit snippet OMZP::command-not-found
 

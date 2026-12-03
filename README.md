@@ -15,7 +15,11 @@ After the initial installation, making changes in the files inside `dotfiles` di
 
 ### Other scripts
 
-There are certain shell scripts here that setup more than just dotfiles in home directory such as `android.sh`, `asdf.sh` and so on. These can be used to update setup confiurations for the associated tools or system settings.
+There are certain shell scripts here that setup more than just dotfiles in home directory such as `android.sh`, `mise.sh` and so on. These can be used to update setup confiurations for the associated tools or system settings.
+
+### Language runtimes
+
+[mise](https://mise.jdx.dev/) installs the tools listed in `dotfiles/.config/mise/config.toml`. After changing that file, run `dotfiles.sh` and then `mise.sh`.
 
 ## Making updates
 
