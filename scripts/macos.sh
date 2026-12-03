@@ -99,8 +99,6 @@ mkdir -p ~/Developer
 
 # Restart the applications to apply changes
 for app in "Mail" \
-	"Photos" \
-	"Safari" \
 	"Finder" \
 	"SystemUIServer"; do
 	killall "${app}" &> /dev/null
