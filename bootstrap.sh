@@ -6,7 +6,7 @@ set -e
 cd "$(dirname "$0")" || exit 1
 
 # Get confirmation from user
-read -p "This may overwrite existing files and configurations in your home directory. Are you sure? (y/n) " -n 1;
+read -r -p "This may overwrite existing files and configurations in your home directory. Are you sure? (y/n) " -n 1;
 echo "";
 
 if [[ $REPLY =~ ^[Yy]$ ]]; then
