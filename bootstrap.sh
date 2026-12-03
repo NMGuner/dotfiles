@@ -26,9 +26,6 @@ if [[ $REPLY =~ ^[Yy]$ ]]; then
     # Run mise.sh
     ./scripts/mise.sh
 
-    # Run rust.sh
-    ./scripts/rust.sh
-
     # Run android.sh
     ./scripts/android.sh
 

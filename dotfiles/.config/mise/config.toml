@@ -11,8 +11,10 @@ ruby = "3"
 python = ["3.14", "2.7"]
 pipx = "latest"
 uv = "latest"
+rust = { version = "stable", components = ["rust-src", "rustfmt", "clippy", "rust-analyzer"] }
 
 [settings]
 # Also read .nvmrc, .python-version and the like, as legacy_version_file did in asdf.
 # For pnpm and yarn this reads the "packageManager" field in package.json, as corepack did.
-idiomatic_version_file_enable_tools = ["go", "java", "node", "pnpm", "python", "ruby", "yarn"]
+# For rust this reads rust-toolchain.toml, which the global rust entry would otherwise override.
+idiomatic_version_file_enable_tools = ["go", "java", "node", "pnpm", "python", "ruby", "rust", "yarn"]
