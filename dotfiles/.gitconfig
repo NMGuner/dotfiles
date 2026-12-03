@@ -3,20 +3,28 @@
 	email = 9140452+NMGuner@users.noreply.github.com
 [core]
 	excludesfile = ~/.gitignore_global
-    pager = delta
+	pager = delta
 [init]
 	defaultBranch = main
 [credential]
 	helper = osxkeychain
 [interactive]
-    diffFilter = delta --color-only
+	diffFilter = delta --color-only
 [delta]
-    navigate = true
-    dark = true
+	navigate = true
+	dark = true
 	side-by-side = true
 	line-numbers = true
 [merge]
-    conflictstyle = zdiff3
+	conflictstyle = zdiff3
+[pull]
+	ff = only
+[push]
+	autoSetupRemote = true
+[fetch]
+	prune = true
+[rerere]
+	enabled = true
 # Machine-specific settings kept out of this repo; Git skips the file if it is missing
 [include]
 	path = ~/.gitconfig.local
