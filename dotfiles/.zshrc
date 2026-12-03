@@ -39,8 +39,6 @@ zinit snippet OMZL::theme-and-appearance.zsh
 HISTSIZE=290000
 SAVEHIST=$HISTSIZE
 
-eval "$(/opt/homebrew/bin/brew shellenv)"
-
 #########################################################################
 # SETOPT
 #########################################################################
@@ -51,7 +49,6 @@ setopt hist_ignore_space      # ignore commands that start with space
 setopt hist_verify            # show command with history expansion to user before running it
 setopt inc_append_history     # add commands to HISTFILE in order of execution
 setopt share_history          # share command history data
-setopt always_to_end          # cursor moved to the end in full completion
 setopt hash_list_all          # hash everything before completion
 setopt always_to_end          # when completing from the middle of a word, move the cursor to the end of the word
 setopt complete_in_word       # allow completion from within a word/phrase
