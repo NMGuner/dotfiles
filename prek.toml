@@ -18,5 +18,5 @@ hooks = [
 repo = "local"
 hooks = [
   { id = "zsh-syntax", name = "zsh syntax", language = "system", entry = "zsh -c 'for f; do zsh -n \"$f\" || exit 1; done' zsh-syntax", files = "^(scripts/.*\\.sh|dotfiles/\\.(zshrc|zprofile|exports|aliases|zinit))$" },
-  { id = "bash-syntax", name = "bash syntax", language = "system", entry = "bash -c 'for f; do bash -n \"$f\" || exit 1; done' bash-syntax", files = "^bootstrap\\.sh$" },
+  { id = "shellcheck", name = "shellcheck", language = "system", entry = "shellcheck", types = ["bash"] },
 ]

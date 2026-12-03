@@ -23,7 +23,7 @@ There are certain shell scripts here that setup more than just dotfiles in home 
 
 ### Lint hooks
 
-[prek](https://prek.j178.dev/) checks the shell scripts' syntax, whitespace and line endings before each commit, using the hooks in `prek.toml`. Enable them once per clone:
+[prek](https://prek.j178.dev/) checks the shell scripts (zsh syntax, and shellcheck for bash), whitespace and line endings before each commit, using the hooks in `prek.toml`. Enable them once per clone:
 
 ```bash
 prek install
