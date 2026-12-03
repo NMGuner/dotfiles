@@ -19,7 +19,17 @@ There are certain shell scripts here that setup more than just dotfiles in home 
 
 ### Language runtimes
 
-[mise](https://mise.jdx.dev/) installs the tools listed in `dotfiles/.config/mise/config.toml`. After changing that file, run `dotfiles.sh` and then `mise.sh`.
+[mise](https://mise.jdx.dev/) installs the tools listed in `dotfiles/.config/mise/config.toml`, including Rust through rustup. After changing that file, run `dotfiles.sh` and then `mise.sh`.
+
+### Lint hooks
+
+[prek](https://prek.j178.dev/) checks the shell scripts' syntax, whitespace and line endings before each commit, using the hooks in `prek.toml`. Enable them once per clone:
+
+```bash
+prek install
+```
+
+To check every file, run `prek run --all-files`.
 
 ## Making updates
 

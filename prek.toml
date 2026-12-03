@@ -1,0 +1,22 @@
+# Lint hooks for prek (https://prek.j178.dev/); enable them with `prek install`
+
+[[repos]]
+repo = "builtin"
+hooks = [
+  { id = "trailing-whitespace", exclude = "^dotfiles/\\.p10k\\.zsh$" },
+  { id = "end-of-file-fixer" },
+  { id = "mixed-line-ending" },
+  { id = "check-merge-conflict" },
+  { id = "check-toml" },
+  { id = "check-added-large-files" },
+  { id = "detect-private-key" },
+  { id = "check-executables-have-shebangs" },
+  { id = "check-shebang-scripts-are-executable", exclude = "^dotfiles/\\.(aliases|exports)$" },
+]
+
+[[repos]]
+repo = "local"
+hooks = [
+  { id = "zsh-syntax", name = "zsh syntax", language = "system", entry = "zsh -c 'for f; do zsh -n \"$f\" || exit 1; done' zsh-syntax", files = "^(scripts/.*\\.sh|dotfiles/\\.(zshrc|zprofile|exports|aliases|zinit))$" },
+  { id = "bash-syntax", name = "bash syntax", language = "system", entry = "bash -c 'for f; do bash -n \"$f\" || exit 1; done' bash-syntax", files = "^bootstrap\\.sh$" },
+]
