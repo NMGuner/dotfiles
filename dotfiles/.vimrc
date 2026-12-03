@@ -1,7 +1,5 @@
-" Use the Solarized Dark theme
+" Use colors that suit a dark terminal background
 set background=dark
-colorscheme solarized
-let g:solarized_termtrans=1
 
 " Make Vim more useful
 set nocompatible
@@ -25,6 +23,12 @@ let mapleader=","
 set binary
 set noeol
 " Centralize backups, swapfiles and undo history
+for s:dir in ["backups", "swaps", "undo"]
+	if !isdirectory(expand("~/.vim/" . s:dir))
+		call mkdir(expand("~/.vim/" . s:dir), "p", 0700)
+	endif
+endfor
+unlet s:dir
 set backupdir=~/.vim/backups
 set directory=~/.vim/swaps
 if exists("&undodir")
