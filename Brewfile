@@ -53,6 +53,8 @@ brew "pinentry-mac"
 brew "prek"
 # Display and control your Android device
 brew "scrcpy"
+# Static analysis and lint tool, for (ba)sh scripts
+brew "shellcheck"
 # Editor of encrypted files
 brew "sops"
 # Terminal multiplexer
