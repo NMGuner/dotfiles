@@ -160,6 +160,7 @@ defaults -currentHost write com.apple.ImageCapture disableHotPlug -bool true
 ###############################################################################
 
 # Save simulator screenshots to custom location
+mkdir -p ~/Pictures/"Simulator Screenshots"
 defaults write com.apple.iphonesimulator ScreenShotSaveLocation -string "~/Pictures/Simulator Screenshots"
 
 ###############################################################################
