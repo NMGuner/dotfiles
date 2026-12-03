@@ -6,6 +6,7 @@ zinit ice depth=1 # git clone depth
 zinit light romkatv/powerlevel10k
 
 zinit snippet OMZL::git.zsh
+zinit snippet OMZP::git
 
 zinit snippet OMZP::mise
 zinit snippet OMZP::colored-man-pages

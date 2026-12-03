@@ -48,11 +48,10 @@ alias ips="ifconfig -a | grep -o 'inet6\? \(addr:\)\?\s\?\(\(\([0-9]\+\.\)\{3\}[
 alias ifactive="ifconfig | awk '/^[^ \t]/ { if (b ~ /status: active/) printf \"%s\", b; b = \"\" } { b = b \$0 \"\n\" } END { if (b ~ /status: active/) printf \"%s\", b }'"
 
 # Cleanup
-# Empty the Trash on all mounted volumes and the main HDD.
-# Also, clear Apple’s System Logs to improve shell startup speed.
-# Finally, clear download history from quarantine. https://mths.be/bum
-alias emptytrash="sudo rm -rfv /Volumes/*/.Trashes; sudo rm -rfv ~/.Trash"
-alias cleanup="emptytrash; sudo rm -rfv /private/var/log/asl/*.asl; sqlite3 ~/Library/Preferences/com.apple.LaunchServices.QuarantineEventsV* 'delete from LSQuarantineEvent'"
+# Empty the Trash on all mounted volumes through Finder.
+# Then clear download history from quarantine. https://mths.be/bum
+alias emptytrash="osascript -e 'tell application \"Finder\" to empty trash'"
+alias cleanup="emptytrash; sqlite3 ~/Library/Preferences/com.apple.LaunchServices.QuarantineEventsV* 'delete from LSQuarantineEvent'"
 
 # Hidden files in Finder
 alias showhidden="defaults write com.apple.finder AppleShowAllFiles -bool true && killall Finder"
@@ -86,37 +85,6 @@ alias reload="exec ${SHELL} -l"
 
 # Print PATH
 alias path='echo -e ${PATH//:/\\n}'
-
-# Git
-alias g="git"
-alias ga="git add"
-alias gaa="git add --all"
-alias gb="git branch"
-alias gba="git branch -a"
-alias gbd="git branch -d"
-alias gc="git commit -v"
-alias gca="git commit -v -a"
-alias gcam="git commit -v -a -m"
-alias gco="git checkout"
-alias gcp="git cherry-pick"
-alias gd="git diff"
-alias gds="git diff --staged"
-alias gf="git fetch"
-alias gfo="git fetch origin"
-alias gl="git pull"
-alias glf="git pull --ff-only"
-alias glg="git log --stat"
-alias glgg="git log --graph"
-alias glgga="git log --graph --decorate --all"
-alias gm="git merge"
-alias gmt="git mergetool"
-alias gp="git push"
-alias gpl="git pull"
-alias gplr="git pull --rebase"
-alias gpr="git pull --rebase"
-alias gr="git remote"
-alias grv="git remote -v"
-alias gs="git status -sb"
 
 # Lazygit
 alias lg="lazygit"
