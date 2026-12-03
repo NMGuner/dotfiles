@@ -120,3 +120,6 @@ alias gs="git status -sb"
 
 # Lazygit
 alias lg="lazygit"
+
+# WHOIS
+alias whoisq='bash -c '\''whois "$1" | grep -Ei "^[[:space:]]*(domain name|registrar|creation date|updated date|registry expiry date|registrant (organization|country)|name server|domain status):" | awk "!seen[tolower(\$0)]++"'\'' _'
