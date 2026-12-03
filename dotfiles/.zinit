@@ -16,7 +16,7 @@ zinit snippet OMZP::command-not-found
 # Plugins
 ###################################################
 # autosuggestions
-ZSH_AUTOSUGGEST_BUFFER_MAX_SIZE=20
+ZSH_AUTOSUGGEST_BUFFER_MAX_SIZE=100
 zinit ice wait="0a" lucid atload="_zsh_autosuggest_start"
 zinit light zsh-users/zsh-autosuggestions
 # syntax highlighting
