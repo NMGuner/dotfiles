@@ -5,8 +5,7 @@ cd "$(dirname "$0")/.." || exit 1
 
 echo "Installing Homebrew formulae and casks..."
 
-which -s brew
-if [[ $? != 0 ]]; then
+if ! command -v brew > /dev/null; then
     /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
     # A fresh install isn't on PATH yet; load it for the rest of this script
     eval "$(/opt/homebrew/bin/brew shellenv)"
