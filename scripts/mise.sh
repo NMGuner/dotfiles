@@ -5,11 +5,11 @@
 cd "$HOME" || exit 1
 
 echo "Installing mise tools..."
-mise install
+mise install || exit 1
 
 echo "Upgrading mise tools..."
 # Stays within the versions in the config; --no-prune keeps the old installs
-mise upgrade --no-prune
+mise upgrade --no-prune || exit 1
 
 # Register Java with macOS so /usr/libexec/java_home finds it
 JAVA_INSTALL="$(mise where java)"
