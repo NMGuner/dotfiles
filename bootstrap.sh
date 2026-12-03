@@ -5,13 +5,13 @@ set -e
 # Run from the repo root so the ./scripts paths below work from any folder
 cd "$(dirname "$0")" || exit 1
 
-sudo -v;
-
 # Get confirmation from user
 read -p "This may overwrite existing files and configurations in your home directory. Are you sure? (y/n) " -n 1;
 echo "";
 
 if [[ $REPLY =~ ^[Yy]$ ]]; then
+    sudo -v;
+
     echo "Starting bootstrap process...";
 
     # Run dotfiles.sh
