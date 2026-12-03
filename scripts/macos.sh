@@ -7,14 +7,6 @@ echo "Applying MacOS settings..."
 # settings we’re about to change
 osascript -e 'tell application "System Settings" to quit'
 
-# Ask for the administrator password upfront
-if [[ "$1" != "--force" && "$1" != "-f" ]]; then
-	sudo -v
-fi;
-
-# Keep-alive: update existing `sudo` time stamp until `.macos` has finished
-while true; do sudo -n true; sleep 60; kill -0 "$$" || exit; done 2>/dev/null &
-
 ###############################################################################
 # Screenshots                                                                 #
 ###############################################################################

@@ -36,7 +36,7 @@ if [[ $REPLY =~ ^[Yy]$ ]]; then
     ./scripts/zsh.sh
 
     # Run macos.sh
-    ./scripts/macos.sh --force
+    ./scripts/macos.sh
 
     echo "Bootstrap process completed.";
 fi;
