@@ -1,4 +1,3 @@
-tap "alexstrnik/browserino", "https://github.com/AlexStrNik/homebrew-Browserino"
 # Simple, modern, secure file encryption
 brew "age"
 # YAML Parser
@@ -15,6 +14,8 @@ brew "bundletool"
 brew "coreutils"
 # Get a file from an HTTP, HTTPS or FTP server
 brew "curl"
+# CLI tool for interacting with Forgejo
+brew "forgejo-cli"
 # GNU awk utility
 brew "gawk"
 # GitHub command-line tool
@@ -41,7 +42,7 @@ brew "lsd"
 brew "mas"
 # Dependency manager that installs and runs Swift command-line tool packages
 brew "mint"
-# Polyglot runtime manager
+# Polyglot runtime manager (asdf rust clone)
 brew "mise"
 # Deep clean and optimize your Mac
 brew "mole"
@@ -51,6 +52,8 @@ brew "opentofu"
 brew "pinentry-mac"
 # Fast Git hook manager written in Rust, drop-in alternative to pre-commit
 brew "prek"
+# QR Code generation
+brew "qrencode"
 # Display and control your Android device
 brew "scrcpy"
 # Static analysis and lint tool, for (ba)sh scripts
@@ -59,6 +62,8 @@ brew "shellcheck"
 brew "sops"
 # Terminal multiplexer
 brew "tmux"
+# Tools for the WireGuard secure network tunnel
+brew "wireguard-tools"
 # Tool for managing your YubiKey configuration
 brew "ykman"
 # Flexible and fast Zsh plugin manager
@@ -69,12 +74,10 @@ cask "android-commandlinetools"
 cask "app-tamer"
 # App for managing battery charging
 cask "batfi"
-# Desktop password and login vault
+# Open source desktop password manager with encrypted vault and autofilling
 cask "bitwarden"
 # Scriptable scratchpad for developers
 cask "boop"
-# Browserino is a tiny browser selector for MacOS written in SwiftUI
-cask "alexstrnik/browserino/browserino", trusted: true
 # Open source IDE for exploring and testing APIs
 cask "bruno"
 # Anthropic's official Claude AI desktop app
@@ -89,15 +92,25 @@ cask "cork"
 cask "downie"
 # Web browser
 cask "firefox"
+# Monospaced coding typeface with ligatures for programming operators
 cask "font-fira-code"
+# Fira Code patched with Nerd Fonts developer icons
 cask "font-fira-code-nerd-font"
+# Monospaced companion to Fira Sans for source code
 cask "font-fira-mono"
+# Fira patched with Nerd Fonts developer icons
 cask "font-fira-mono-nerd-font"
+# Monospaced typeface designed for source code
 cask "font-hack"
+# Hack patched with Nerd Fonts developer icons
 cask "font-hack-nerd-font"
+# Monospaced typeface by Raph Levien
 cask "font-inconsolata"
+# Inconsolata patched with Nerd Fonts developer icons
 cask "font-inconsolata-nerd-font"
+# Monospaced typeface for Latin, Greek and Cyrillic
 cask "font-roboto-mono"
+# Roboto Mono patched with Nerd Fonts developer icons
 cask "font-roboto-mono-nerd-font"
 # Terminal emulator that uses platform-native UI and GPU acceleration
 cask "ghostty"
