@@ -1,7 +1,5 @@
 # Simple, modern, secure file encryption
 brew "age"
-# YAML Parser
-brew "libyaml"
 # Automate deployment, configuration, and upgrading
 brew "ansible"
 # Java build tool
